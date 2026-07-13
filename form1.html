@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+<style>
+    :root{
+        --bg--color:rgb(235,52,119);
+    }
+    *{
+        font-family: "Kanturuy  Pro"sans-serif;
+    }
+    .bg-color{
+        background-color: var(--bg--color);
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        transform: all 0.3s ease-in-out;
+    }
+    .bg-color:hover{
+            background-color: var(--bg--color);
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            transform: translateY(-4px);
+            box-shadow: 1px 1px 5px var(--bg--color);
+        }
+    
+    span{
+        padding: 5px 20px;
+        border-radius: 20px;
+        color:rgb(88,220,137);
+        text-shadow: 1px 1px 5px rgb(30,240,30);
+        border:1px solid rgb(52,232,52);
+    }   
+    #span{
+        padding: 5px 10px;
+        border-radius: 12px;
+        color: rgb(255, 18, 18);
+        text-shadow: 1px 1px 5px rgb(254, 19, 82);
+        border: 1px solid rgb(250,8,36);
+
+    }
+
+</style>
+<body>
+    <div class="container-fluid mt-5">
+        <div class="container ">
+            <div class="d-flex justify-content-between px-5">
+                <h3>តាងរាងបញ្ជីលិតផល</h3>
+                <button class="bg-color py-3 px-4" data-bs-toggle="modal" data-bs-toggle="#ClickMe">បន្ថែមលិតផល</button>
+            </div>
+                <div class="container mt-3 px-5">
+                    <table class=" table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>ឈ្មោះផលិតផល</th>
+                                <th>រូបភាព</th>
+                                <th>តម្លៃ</th>
+                                <th>ផ្ទុក</th>
+                                <th>ចំនួន</th>
+                                <th>ថ្លៃបង្កើត</th>
+                                <th>សកម្មភាព</th>
+                            </tr>
+                            <tr>
+                                <th>PT001</th>
+                                <th>MSI</th>
+                                <th>
+                                <img width="80" src="https://i.pinimg.com/736x/f3/0f/81/f30f818fbe400f78c9f5c31a8d63911d.jpg" alt="">
+                                </th>
+                                <th>1000</th>
+                                <th><span id="span">in-stock</span></th>
+                                <th>100</th>
+                                <th>2/2/27</th>
+                                <th>
+                                    <button class="btn btn-danger">Order</button>
+                                    <button class="btn btn-primary">More Order</button>
+
+                                </th>
+
+                            </tr>
+                             <tr>
+                                <th>PT001</th>
+                                <th>MSI</th>
+                                <th>
+                                <img width="80" src="https://i.pinimg.com/736x/f3/0f/81/f30f818fbe400f78c9f5c31a8d63911d.jpg" alt="">
+                                </th>
+                                <th>1000</th>
+                                <th><span id="span">in-stock</span></th>
+                                <th>100</th>
+                                <th>2/2/27</th>
+                                <th>
+                                    <button class="btn btn-danger">Order</button>
+                                    <button class="btn btn-primary">More Order</button>
+
+                                </th>
+
+                            </tr>
+
+
+                        </thead>
+                    </table>
+                </div>
+        </div>
+    </div>
+    <div class="modal fade" id="ClickMe" tabindex="-1" aria-labelledby="examp leModellabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">ព័ត៍មានផលិតផល</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body> 
+<script src="js/bootstrap.js"></script>
+</html>
